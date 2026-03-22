@@ -1,0 +1,29 @@
+# --- Python y Temporales ---
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+temp_predict_logs_*/
+
+# --- Modelos y Checkpoints (PESADOS) ---
+# Bloqueamos cualquier carpeta que contenga pesos de BERT para no saturar GitHub
+checkpoint-*/
+runs_task*/
+models/
+best_model_files/
+*.bin
+*.safetensors
+*.pt
+*.h5
+
+# --- Datos y Predicciones ---
+# Ignoramos el contenido de la carpeta data para mantener el repo ligero
+# pero permitimos que la carpeta 'data/' exista como estructura
+data/training/
+data/dev/
+data/test/
+data/*.json
+
+# Ignoramos las carpetas donde se guardan los resultados finales
+predictions_*/
